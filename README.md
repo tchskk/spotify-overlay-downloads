@@ -6,6 +6,18 @@ Spotify Overlay keeps the current track and playback controls in a floating wind
 
 This preview requires **macOS 14 or later** and works on both Apple silicon and Intel Macs.
 
+## Screenshots
+
+<p align="center">
+  <img src="./spotify-overlay-expanded.png" width="568" alt="Expanded Spotify Overlay with album art, playback controls, and a demo playlist">
+  <br><em>Expanded player with playlist tracks</em>
+</p>
+
+<p align="center">
+  <img src="./spotify-overlay-compact.png" width="252" alt="Compact Spotify Overlay showing the current track, artist, album, and playlist">
+  <br><em>Compact now-playing card</em>
+</p>
+
 ## Install and open
 
 1. Open the downloaded DMG and drag **Spotify Overlay** into **Applications**.
