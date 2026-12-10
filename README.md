@@ -2,9 +2,9 @@
 
 Spotify Overlay keeps the current track and playback controls in a floating window above your other apps. It works with Spotify running on your Mac.
 
-[**Download Spotify Overlay 0.1.1 for macOS**](https://github.com/tchskk/spotify-overlay-downloads/releases/download/v0.1.1/Spotify-Overlay-v0.1.1-macOS-Universal-Preview.dmg)
+[**Download Spotify Overlay 1.0.0 for macOS**](https://github.com/tchskk/spotify-overlay-downloads/releases/download/v1.0.0/Spotify-Overlay-v1.0.0-macOS-Universal.dmg)
 
-This preview requires **macOS 14 or later** and works on both Apple silicon and Intel Macs.
+Spotify Overlay requires **macOS 14 or later** and works on both Apple silicon and Intel Macs.
 
 ## Screenshots
 
@@ -22,7 +22,7 @@ This preview requires **macOS 14 or later** and works on both Apple silicon and 
 
 1. Open the downloaded DMG and drag **Spotify Overlay** into **Applications**.
 2. Launch **Spotify Overlay** from Applications.
-3. If macOS blocks this unnotarized preview, dismiss the alert. Go to **System Settings → Privacy & Security**, scroll down to **Security**, click **Open Anyway** for Spotify Overlay, and confirm **Open**. This is a one-time approval for the installed copy. [Apple’s first-launch instructions](https://support.apple.com/en-us/102445)
+3. If macOS blocks the unnotarized app, dismiss the alert. Go to **System Settings → Privacy & Security**, scroll down to **Security**, click **Open Anyway** for Spotify Overlay, and confirm **Open**. This is a one-time approval for the installed copy. [Apple’s first-launch instructions](https://support.apple.com/en-us/102445)
 4. Open the Spotify desktop app and leave it running. In the overlay, click **Enable playback controls**, then click **Allow** when macOS asks. If you previously denied access, go to **System Settings → Privacy & Security → Automation** and turn on **Spotify** under **Spotify Overlay**.
 
 ## Connect your Spotify library (optional)
