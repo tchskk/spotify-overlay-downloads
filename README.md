@@ -2,25 +2,25 @@
 
 Spotify Overlay keeps the current track and playback controls in a floating window while Spotify runs on your Mac. Resize it from a compact now-playing card to a player with playlist tracks.
 
-[**Download Spotify Overlay 1.1.0 for macOS**](https://github.com/tchskk/spotify-overlay-downloads/releases/download/v1.1.0/Spotify-Overlay-v1.1.0-macOS-Universal.dmg)
+[**Download Spotify Overlay 1.1.1 for macOS**](https://github.com/tchskk/spotify-overlay-downloads/releases/download/v1.1.1/Spotify-Overlay-v1.1.1-macOS-Universal.dmg)
 
 Requires **macOS 14 or later**. The same installer works on Apple silicon and Intel Macs.
 
 ## Screenshots
 
 <p align="center">
-  <img src="./spotify-overlay-expanded.png" width="568" alt="Expanded Spotify Overlay showing album art, playback controls, playlist refresh time, and tracks">
-  <br><em>Expanded player and playlist browser</em>
+  <img src="./spotify-overlay-expanded.png" width="568" alt="Expanded Spotify Overlay with the vertical volume slider open and a playlist sorted by Date added">
+  <br><em>Expanded player with volume control and a playlist sorted by Date added</em>
 </p>
 
 <p align="center">
   <img src="./spotify-overlay-compact.png" width="252" alt="Compact Spotify Overlay showing the current track and artwork">
-  <br><em>Compact now-playing card</em>
+  <br><em>Compact now-playing card in the Light theme</em>
 </p>
 
 <p align="center">
   <img src="./spotify-overlay-settings.png" width="440" alt="Settings showing Dark, Light, Black Tint and White Tint themes, the Tint opacity slider, and API usage">
-  <br><em>Themes, tint opacity, and Spotify API usage</em>
+  <br><em>White Tint, custom opacity, and Spotify API usage</em>
 </p>
 
 ## Install or update
@@ -46,6 +46,8 @@ Use **Disconnect** in Settings to remove the connection and clear cached playlis
 ## Use the overlay
 
 - **Resize** from a window edge or the lower-left grip to reveal playback controls and playlist tracks.
+- **Adjust volume** by hovering over or clicking the speaker icon beside Save in the expanded player.
+- **Sort playlist tracks** by clicking **Date added**. The overlay remembers this choice for each playlist. Spotify controls the upcoming queue.
 - **Change the look** in **Settings → Overlay appearance**. Choose Dark, Light, Black Tint, or White Tint. The tint themes each remember their own opacity.
 - **Update the playlist list** with **Refresh Library** in the playlist dropdown. **Library last refreshed** shows when the playlist list was last updated.
 - **Update a playlist's tracks** by selecting the playlist, then right-clicking a blank area and choosing **Refresh Playlist**. Its last refresh appears in the same menu.
