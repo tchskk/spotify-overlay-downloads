@@ -2,7 +2,7 @@
 
 Spotify Overlay keeps the current track and playback controls in a floating window while Spotify runs on your Mac. Resize it from a compact now-playing card to a player with playlist tracks.
 
-[**Download Spotify Overlay 1.1.1 for macOS**](https://github.com/tchskk/spotify-overlay-downloads/releases/download/v1.1.1/Spotify-Overlay-v1.1.1-build7-macOS-Universal.dmg)
+[**Download Spotify Overlay 1.1.1 for macOS**](https://github.com/tchskk/spotify-overlay-downloads/releases/download/v1.1.1/Spotify-Overlay-v1.1.1-build8-macOS-Universal.dmg)
 
 Requires **macOS 14 or later**. The same installer works on Apple silicon and Intel Macs.
 
@@ -14,7 +14,7 @@ Requires **macOS 14 or later**. The same installer works on Apple silicon and In
 </p>
 
 <p align="center">
-  <img src="./spotify-overlay-player.png" width="292" alt="Compact player showing elapsed time and song duration beside the seek bar">
+  <img src="./spotify-overlay-player.png" width="292" alt="Compact player showing elapsed time and song duration below the seek bar, with an inset resize grip">
   <br><em>Compact player with playback controls and song timer</em>
 </p>
 
