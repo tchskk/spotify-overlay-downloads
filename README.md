@@ -2,7 +2,7 @@
 
 Spotify Overlay keeps the current track and playback controls in a floating window while Spotify runs on your Mac. Resize it from a compact now-playing card to a player with playlist tracks.
 
-[**Download Spotify Overlay 1.1.1 for macOS**](https://github.com/tchskk/spotify-overlay-downloads/releases/download/v1.1.1/Spotify-Overlay-v1.1.1-macOS-Universal.dmg)
+[**Download Spotify Overlay 1.1.1 for macOS**](https://github.com/tchskk/spotify-overlay-downloads/releases/download/v1.1.1/Spotify-Overlay-v1.1.1-build7-macOS-Universal.dmg)
 
 Requires **macOS 14 or later**. The same installer works on Apple silicon and Intel Macs.
 
@@ -11,6 +11,11 @@ Requires **macOS 14 or later**. The same installer works on Apple silicon and In
 <p align="center">
   <img src="./spotify-overlay-expanded.png" width="568" alt="Expanded Spotify Overlay with the vertical volume slider open and a playlist sorted by Date added">
   <br><em>Expanded player with volume control and a playlist sorted by Date added</em>
+</p>
+
+<p align="center">
+  <img src="./spotify-overlay-player.png" width="292" alt="Compact player showing elapsed time and song duration beside the seek bar">
+  <br><em>Compact player with playback controls and song timer</em>
 </p>
 
 <p align="center">
@@ -45,7 +50,7 @@ Use **Disconnect** in Settings to remove the connection and clear cached playlis
 
 ## Use the overlay
 
-- **Resize** from a window edge or the lower-left grip to reveal playback controls and playlist tracks.
+- **Resize** from a window edge or the lower-left grip to reveal playback controls and the song timer, then expand further to browse playlist tracks.
 - **Adjust volume** by hovering over or clicking the speaker icon beside Save in the expanded player.
 - **Sort playlist tracks** by clicking **Date added**. The overlay remembers this choice for each playlist. Spotify controls the upcoming queue.
 - **Change the look** in **Settings → Overlay appearance**. Choose Dark, Light, Black Tint, or White Tint. The tint themes each remember their own opacity.
